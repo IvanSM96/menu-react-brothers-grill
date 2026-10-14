@@ -1,0 +1,253 @@
+{
+  "menu": {
+    "left": [
+      {
+        "id": "huaraches",
+        "title": "Huaraches",
+        "subtitle": ["🥬 Saludable o 🔥 Antojito"],
+        "items": [
+          {
+            "type": "item",
+            "name": "Huarache de Nopal",
+            "price": 100,
+            "badge": "🥬",
+            "subtitle": [
+              "Ligero · Sin grasa · Sin masa",
+              "Proteínas:",
+              "Bistec · Pechuga Asada · Pechuga Empanizada · Suadero · Longaniza · Arrachera · Chorizo Argentino.",
+              "Incluye ensalada"
+            ]
+          },
+          {
+            "type": "item",
+            "name": "Huarache de Masa",
+            "price": 90,
+            "badge": "🔥",
+            "subtitle": [
+              "Tradicional · Antojito mexicano",
+              "Proteínas:",
+              "Bistec · Pechuga Asada · Pechuga Empanizada · Suadero · Longaniza · Arrachera · Chorizo Argentino."
+            ]
+          }
+        ]
+      },
+
+      {
+        "id": "quesadillas",
+        "title": "Quesadillas",
+        "subtitle": [
+          "🔥 Antojito mexicano",
+          "Fritas o al comal · Hechas al momento"
+        ],
+        "items": [
+          { "type": "item", "name": "Quesadilla", "price": 35 },
+          { "type": "item", "name": "Quesadilla Combinada", "price": 38 },
+          {
+            "type": "subtitle",
+            "name": "Proteína:",
+            "subtitle": [
+              "Proteínas:",
+              "Queso · Tinga · Champiñones ·  Papa con Chorizo · Chicharron prensado · Chicharron Guisado."
+            ]
+          }
+        ]
+      },
+
+      {
+        "id": "gorditas",
+        "title": "Gorditas",
+        "subtitle": ["🔥 Rellenas y doradas", "Antojito bien servido"],
+        "items": [
+          { "type": "item", "name": "Sencilla", "price": 43 },
+          { "type": "item", "name": "Con Queso", "price": 48 },
+          {
+            "type": "item",
+            "name": "Con Proteína",
+            "price": 53,
+            "subtitle": [
+              "Proteínas:",
+              "Bistec · Pechuga Asada · Pechuga Empanizada · Suadero · Longaniza · Arrachera · Chorizo Argentino."
+            ]
+          },
+          { "type": "item", "name": "Proteína con Queso", "price": 58 }
+        ]
+      },
+      {
+        "id": "sopes",
+        "title": "Sopes",
+        "subtitle": ["Fritas o al comal · Hechos al Momento"],
+        "items": [
+          { "type": "item", "name": "Sencillo", "price": 43 },
+          { "type": "item", "name": "Con Queso", "price": 48 },
+          {
+            "type": "item",
+            "name": "Con Proteína",
+            "price": 53,
+            "subtitle": [
+              "Proteínas:",
+              "Bistec · Pechuga Asada · Pechuga Empanizada · Suadero · Longaniza · Arrachera · Chorizo Argentino · Queso · Tinga · Champiñones · Papa con Chorizo · Chicharron Guisado."
+            ]
+          },
+          { "type": "item", "name": "Proteína con Queso", "price": 58 }
+        ]
+      },
+      {
+        "id": "pambazos",
+        "title": "Pambazos",
+        "items": [
+          { "type": "item", "name": "Sencillo", "price": 50 },
+          { "type": "item", "name": "Combinado", "price": 60 }
+        ]
+      }
+    ],
+
+    "right": [
+      {
+        "id": "chilaquiles",
+        "title": "Chilaquiles",
+        "subtitle": ["🔥 Antojo o Tradicional", "Salsa roja o verde"],
+        "items": [
+          {
+            "type": "item",
+            "name": "Chilaquiles Rellenos",
+            "badge": "⭐",
+            "subtitle": [
+              "Antojito especial · Hechos a mano",
+              "Totopos de masa rellenos uno por uno",
+              "Rellenos:",
+              "Queso · Champiñones · Chicharron."
+            ],
+            "price": 110
+          },
+          { "type": "item", "name": "Proteína Extra", "price": 20 },
+          {
+            "type": "item",
+            "name": "Chilaquiles Tradicionales Chicos",
+            "subtitle": ["Incluye proteína"],
+            "price": 65
+          },
+          {
+            "type": "item",
+            "name": "Chilaquiles Tradicionales Grandes",
+            "subtitle": ["Incluye proteína"],
+            "price": 95
+          },
+          {
+            "type": "subtitle",
+            "label": "Proteínas:",
+            "subtitle": [
+              "Bistec · Pechuga Asada · Pechuga Empanizada · Suadero · Longaniza · Arrachera · Chorizo Argentino."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tacos",
+        "title": "Tacos",
+        "subtitle": ["🔥 Antojo clásico", "Todos incluyen papas"],
+        "items": [
+          { "type": "item", "name": "Bistec", "price": 33 },
+          { "type": "item", "name": "Pechuga Asada", "price": 33 },
+          { "type": "item", "name": "Pechuga Empanizada", "price": 33 },
+          { "type": "item", "name": "Suadero", "price": 33 },
+          { "type": "item", "name": "Longaniza", "price": 33 },
+          { "type": "item", "name": "Campechano", "price": 33 },
+          { "type": "item", "name": "Arrachera", "price": 33 },
+          { "type": "item", "name": "Chorizo Argentino", "price": 33 },
+          { "type": "item", "name": "Queso Extra", "price": 10 }
+        ]
+      },
+
+      {
+        "id": "extras",
+        "title": "Extras",
+
+        "items": [
+          {
+            "type": "item",
+            "name": "Burrito",
+
+            "price": 100
+          },
+          {
+            "type": "item",
+            "name": "Club Sándwich",
+            "price": 100
+          },
+          {
+            "type": "item",
+            "name": "Enchiladas",
+            "price": 100
+          }
+        ]
+      },
+
+      {
+        "id": "bebidas",
+        "title": "Bebidas",
+
+        "items": [
+          {
+            "type": "item",
+            "name": "Refresco",
+            "subtitle": ["Coca-Cola · Del Valle Mango"],
+            "price": 28
+          },
+          {
+            "type": "item",
+            "name": "Agua Natural Medio",
+            "subtitle": ["500 ml"],
+            "price": 25
+          },
+          {
+            "type": "item",
+            "name": "Agua Natural Litro",
+            "subtitle": ["1 litro"],
+            "price": 50
+          },
+          {
+            "type": "subtitle",
+            "label": "Aguas del día:",
+            "subtitle": ["Horchata · Jamaica"]
+          },
+          {
+            "type": "item",
+            "name": "Licuados Medio",
+            "subtitle": ["500 ml", "Mamey · Fresa · Chocolate"],
+            "price": 35
+          },
+          {
+            "type": "item",
+            "name": "Licuados Litro",
+            "subtitle": ["1 litro", "Mamey · Fresa · Chocolate"],
+            "price": 70
+          },
+          {
+            "type": "cafe",
+            "name": "Café",
+            "subtitle": ["250 ml"],
+            "price": 25
+          }
+        ]
+      }
+    ]
+  },
+
+  "qr": {
+    "menu": {
+      "label": "Visita nuestra página",
+      "description": "Fotos, ingredientes y precios",
+      "url": "http://brothersgrill.com.mx"
+    },
+    "order": {
+      "label": "Pedidos",
+      "description": "Ordena aquí sin hacer fila",
+      "url": "https://wa.me/message/KYEKFYBXR27VB1?text=Hola%20👋%0AQuisiera%20hacer%20un%20pedido,%20¿me%20pueden%20apoyar%20con%20el%20menú%20y%20disponibilidad?"
+    }
+  },
+
+  "footer": {
+    "payments": ["Pago con tarjeta", "Efectivo", "Transferencia"],
+    "notes": ["Precios en pesos mexicanos", "Pregunta por promociones del día"]
+  }
+}
